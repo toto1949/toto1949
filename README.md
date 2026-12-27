@@ -1,38 +1,69 @@
 <p align="center">
-  <img width="100%" src="hero-animated.gif" alt="Taoufiq El Moutaouakil — iOS, AI and full-stack engineering. Building reliable apps and AI-powered products.">
+  <img width="100%" src="pixel-header.svg" alt="Taoufiq El Moutaouakil — iOS and AI Software Engineer. Animated pixel signature and developer portrait.">
 </p>
 
-## Hi, I'm Taoufiq.
+<p align="center">
+  <a href="https://www.taoufiqelmoutaouakil.com"><b>Portfolio</b></a> ·
+  <a href="https://memoriestomelody.com"><b>Live product</b></a> ·
+  <a href="https://github.com/toto1949?tab=repositories"><b>Repositories</b></a>
+</p>
 
-I'm an iOS engineer building native mobile applications and AI-enabled products. I enjoy taking an idea from architecture through implementation, testing, and delivery. My work spans Swift and SwiftUI, API integrations, backend services, and media-generation workflows.
+## 01 / About me
 
-[Portfolio](https://www.taoufiqelmoutaouakil.com) · [Memories to Melody](https://memoriestomelody.com) · [All repositories](https://github.com/toto1949?tab=repositories)
+I'm an iOS engineer who builds AI-enabled products, from native Swift interfaces to backend services and media-generation workflows. I care about practical architecture, reliable integrations, testability, and bringing ideas into production.
 
-## Selected projects
+## 02 / Selected work
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/toto1949/StyleIA"><img width="100%" src="sceneme.png" alt="SceneMe: cinematic photo and video creation with SwiftUI, StoreKit 2, and Node.js"></a><br><a href="https://github.com/toto1949/StyleIA">Code and architecture →</a></td>
-<td width="50%" valign="top"><a href="https://github.com/toto1949/melora"><img width="100%" src="melora.png" alt="Memories to Melody: personalized AI songs with Next.js, Supabase and Stripe"></a><br><a href="https://github.com/toto1949/melora">Code and architecture →</a> · <a href="https://memoriestomelody.com">Live product →</a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/toto1949/Subwise"><img width="100%" src="subwise.png" alt="Subwise: subscription savings with SwiftUI, SwiftData and Fastify"></a><br><a href="https://github.com/toto1949/Subwise">Code and architecture →</a></td>
-<td width="50%" valign="top"><a href="https://github.com/toto1949/scenebeat-ai"><img width="100%" src="scenebeat.png" alt="SceneBeat AI prototype: SwiftUI, NestJS and BullMQ media generation workflow"></a><br><a href="https://github.com/toto1949/scenebeat-ai">Code and architecture →</a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/toto1949/Football-Leagues"><img width="100%" src="football.png" alt="Football Leagues: UIKit, Combine and MVVM-C sports app"></a><br><a href="https://github.com/toto1949/Football-Leagues">Code and architecture →</a></td>
-<td width="50%" valign="top"><a href="https://github.com/toto1949/taoufiq-portfolio"><img width="100%" src="portfolio.png" alt="Developer portfolio website repository"></a><br><a href="https://github.com/toto1949/taoufiq-portfolio">Portfolio source →</a></td>
-</tr>
-</table>
+### SceneMe · AI creative tools
 
-## Engineering focus
+[![SceneMe — cinematic photo and video creation with SwiftUI, StoreKit 2, and Node.js](pixel-sceneme.svg)](https://github.com/toto1949/StyleIA)
+
+Native iOS creative experience with a backend for AI-powered media generation. [Repository and architecture →](https://github.com/toto1949/StyleIA)
+
+### Memories to Melody · AI product
+
+[![Memories to Melody — Next.js, Supabase and Stripe](pixel-melora.svg)](https://github.com/toto1949/melora)
+
+End-to-end personalized song experience with checkout, background generation and private listening. [Repository →](https://github.com/toto1949/melora) · [Live product →](https://memoriestomelody.com)
+
+### Subwise · Consumer fintech
+
+[![Subwise — SwiftUI, SwiftData and Fastify](pixel-subwise.svg)](https://github.com/toto1949/Subwise)
+
+Native subscription management and savings experience with guided recommendations and user confirmation. [Repository and architecture →](https://github.com/toto1949/Subwise)
+
+### SceneBeat AI · Media prototype
+
+[![SceneBeat AI — SwiftUI, NestJS and BullMQ](pixel-scenebeat.svg)](https://github.com/toto1949/scenebeat-ai)
+
+Music-video creation prototype with a native iOS client, asynchronous processing and admin dashboard. [Repository and architecture →](https://github.com/toto1949/scenebeat-ai)
+
+### Football Leagues · iOS architecture
+
+[![Football Leagues — UIKit, Combine and MVVM-C](pixel-football.svg)](https://github.com/toto1949/Football-Leagues)
+
+Sports application showcasing modular navigation, reactive networking, caching and dependency injection. [Repository and architecture →](https://github.com/toto1949/Football-Leagues)
+
+### Developer portfolio · Web
+
+[![Personal developer portfolio](pixel-portfolio.svg)](https://github.com/toto1949/taoufiq-portfolio)
+
+[Portfolio source →](https://github.com/toto1949/taoufiq-portfolio)
+
+## 03 / Engineering
+
+![Native mobile, AI integration, backend and quality](pixel-stack.svg)
 
 | Area | Tools and practices |
 | --- | --- |
 | Native mobile | Swift, SwiftUI, UIKit, Combine, SwiftData, Core Data |
 | Architecture | MVVM, MVVM-C, dependency injection, modular features |
-| AI products | AI provider integration, generation workflows, media pipelines |
+| AI products | Model/provider integration, generation workflows, media pipelines |
 | APIs and data | TypeScript, Node.js, REST, PostgreSQL, Supabase |
 | Quality and delivery | XCTest, XCUITest, GitHub Actions, CI/CD |
 
-I value clean interfaces, reliable integrations, testable architecture, and products that solve real problems.
+## 04 / Connect
+
+[Personal website](https://www.taoufiqelmoutaouakil.com) · [Explore all repositories](https://github.com/toto1949?tab=repositories)
+
+<p align="center"><sub>Pixel artwork is decorative; GitHub's contribution history below is the real activity record.</sub></p>
